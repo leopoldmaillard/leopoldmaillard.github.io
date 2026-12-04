@@ -39,7 +39,7 @@
   --c-iccv: #E0245E;             /* ICCV 2025 Honolulu hibiscus */
   --c-eccv: #0E7C86;             /* ECCV 2026 Malmö, Øresund teal */
   --c-cvpr: #24466F;             /* CVPR 2026 Denver navy */
-  --c-3dv: #6D28D9;
+  --c-3dv: #DAAD5B;              /* 3DV 2027 Thessaloniki gold, rgb(218 173 91) */
   --c-preprint: #6d727b;
   /* Institutions (sampled from their logos where available) */
   --c-polytechnique: #01426A;
@@ -114,6 +114,7 @@
 :root:not([data-theme="dark"]) .is-strava { --mix: 66%; }
 :root:not([data-theme="dark"]) .is-scholar { --mix: 74%; }
 :root:not([data-theme="dark"]) .is-cv { --mix: 52%; }
+:root:not([data-theme="dark"]) .is-3dv { --mix: 55%; }
 
 /* Derived shades, all computed from --c */
 [class*="is-"] {
